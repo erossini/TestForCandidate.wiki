@@ -21,5 +21,5 @@ If we decide to bring you in for further discussions, you should be prepared to 
 All code should be written in C# and target the .NET framework library version 4.6 or higher, or .NET core.  
 Please check all code and send to us in one of this way:
 
-•	into a publicly accessible repository on GitHub and send us a link to your repository
-•	create a zip file (with your name) of your solution and send it to us
+- into a publicly accessible repository on GitHub and send us a link to your repository
+- create a zip file (with your name) of your solution and send it to us
